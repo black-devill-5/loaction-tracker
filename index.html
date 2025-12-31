@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Best Location Tracker</title>
+    <link href='https://api.mapbox.com/mapbox-gl-js/v2.15.0/mapbox-gl.css' rel='stylesheet' />
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h Ethical hacking tool by loaction</h1>
+        <div class="api-key">
+            <label for="mapboxKey">Mapbox API Key (for 3D map):</label>
+            <input type="text" id="mapboxKey" placeholder="Enter your Mapbox API key">
+        </div>
+        <div class="controls">
+            <button id="startTracking">Start Tracking</button>
+            <button id="stopTracking" disabled>Stop Tracking</button>
+            <button id="clearHistory">Clear History</button>
+            <button id="exportData">Export Data</button>
+            <button id="takePhoto">Take Photo</button>
+        </div>
+        <div id="map"></div>
+        <div class="photo-section">
+            <h2>Camera</h2>
+            <video id="video" autoplay></video>
+            <canvas id="canvas" style="display:none;"></canvas>
+        </div>
+        <div class="info">
+            <p id="currentLocation">Current Location: Not tracking</p>
+            <p id="status">Status: Idle</p>
+            <p id="ipAddress">IP Address: Loading...</p>
+            <p id="macAddress">MAC Address: Not available (browser security)</p>
+        </div>
+        <div class="history">
+            <h2>Location History</h2>
+            <ul id="historyList"></ul>
+        </div>
+    </div>
+    <script src='https://api.mapbox.com/mapbox-gl-js/v2.15.0/mapbox-gl.js'></script>
+    <script src="app.js"></script>
+</body>
+</html>
